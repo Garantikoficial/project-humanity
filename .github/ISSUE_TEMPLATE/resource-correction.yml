@@ -1,0 +1,33 @@
+name: Correct a resource
+description: Report a factual error or outdated public-service listing.
+title: "[Correction]: "
+labels: ["data quality"]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Listing name
+      description: Copy the exact name shown in the directory.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs correcting?
+      description: Describe only the public information that is incorrect or outdated. Do not include personal case details.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Reliable source
+      description: Link to the provider's official page or another authoritative public source.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I have not included private, medical, financial, immigration, or other sensitive personal information.
+          required: true
