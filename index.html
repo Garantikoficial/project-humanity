@@ -4,40 +4,50 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An open directory for discovering practical support and trustworthy resources.">
+  <meta name="theme-color" content="#214f40">
   <title>Project Humanity — Find a way forward</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a class="brand" href="#"><span aria-hidden="true">✳</span> Project Humanity</a><a href="https://github.com/Garantikoficial/project-humanity">Contribute on GitHub ↗</a></header>
+  <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+  <header>
+    <a class="brand" href="#"><span aria-hidden="true">✳</span> Project Humanity</a>
+    <nav aria-label="Main navigation">
+      <label class="sr-only" for="language" data-i18n="languageLabel">Language</label>
+      <select id="language" aria-label="Language">
+        <option value="en">English</option><option value="lt">Lietuvių</option><option value="ru">Русский</option>
+      </select>
+      <a href="https://github.com/Garantikoficial/project-humanity" data-i18n="github">Contribute on GitHub ↗</a>
+    </nav>
+  </header>
   <main id="main">
     <section class="hero">
-      <p class="eyebrow">OPEN KNOWLEDGE · HUMAN SUPPORT</p>
-      <h1>When life gets complicated, <em>finding help shouldn't.</em></h1>
-      <p class="lead">A community-built starting point for discovering practical support, useful services, and reliable information.</p>
-      <a class="button" href="#directory">Explore the directory ↓</a>
-      <p class="note">Early prototype. Listings are published only when their sources can be checked.</p>
+      <p class="eyebrow" data-i18n="eyebrow">OPEN KNOWLEDGE · HUMAN SUPPORT</p>
+      <h1 data-i18n="headline">When life gets complicated, <em>finding help shouldn't.</em></h1>
+      <p class="lead" data-i18n="lead">A community-built starting point for discovering practical support, useful services, and reliable information.</p>
+      <a class="button" href="#directory" data-i18n="explore">Explore the directory ↓</a>
+      <p class="note" data-i18n="prototype">Early prototype. Listings are published only when their sources can be checked.</p>
     </section>
     <section class="intro wrap">
-      <div><p class="eyebrow">THE IDEA</p><h2>Make the next step easier.</h2></div>
-      <p>Support can be difficult to navigate when information is scattered or written in unfamiliar language. We want to bring useful, carefully sourced information into one clear place—built openly, with the people who use it.</p>
+      <div><p class="eyebrow" data-i18n="idea">THE IDEA</p><h2 data-i18n="ideaTitle">Make the next step easier.</h2></div>
+      <p data-i18n="ideaBody">Support can be difficult to navigate when information is scattered or written in unfamiliar language. We want to bring useful, carefully sourced information into one clear place—built openly, with the people who use it.</p>
     </section>
     <section class="directory wrap" id="directory">
-      <div class="section-head"><div><p class="eyebrow">COMMUNITY RESOURCE MAP</p><h2>Find a resource</h2></div><span id="result-count" aria-live="polite">Loading…</span></div>
+      <div class="section-head"><div><p class="eyebrow" data-i18n="directoryEyebrow">COMMUNITY RESOURCE DIRECTORY</p><h2 data-i18n="directoryTitle">Find a resource</h2></div><span id="result-count" aria-live="polite">Loading…</span></div>
       <div class="filters">
-        <label for="search">Search by need, name, or place</label>
-        <input id="search" type="search" placeholder="Try “food”, “housing”, or a city…" autocomplete="off">
+        <label for="search" data-i18n="searchLabel">Search by need, name, or place</label>
+        <input id="search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="Try “food”, “housing”, or a city…" autocomplete="off">
         <div class="filter-row">
-          <label for="category">Category</label><select id="category"><option value="all">All categories</option></select>
-          <label for="location">Location</label><input id="location" type="text" placeholder="Any location">
+          <label for="category" data-i18n="categoryLabel">Category</label><select id="category"><option value="all" data-i18n="allCategories">All categories</option></select>
+          <label for="location" data-i18n="locationLabel">Location</label><input id="location" type="text" data-i18n-placeholder="locationPlaceholder" placeholder="Any location">
         </div>
       </div>
-      <div id="resource-list" class="cards" aria-live="polite"><p class="empty">Loading directory…</p></div>
-      <p class="footnote">Confirm details with the provider. Information can change; check the source and review date on each listing.</p>
+      <div id="resource-list" class="cards" aria-live="polite"><p class="empty" data-i18n="loading">Loading directory…</p></div>
+      <p class="footnote" data-i18n="footnote">Confirm details with the provider. Information can change; check the source and review date on each listing.</p>
     </section>
-    <section class="callout"><div><p class="eyebrow">BUILT IN THE OPEN</p><h2>Good information gets better when we build it together.</h2><p>Help verify a resource, improve a translation, report an outdated detail, or make the site more accessible.</p><a class="button dark" href="https://github.com/Garantikoficial/project-humanity/issues">Help improve the project ↗</a></div><span class="ornament" aria-hidden="true">✳</span></section>
+    <section class="callout"><div><p class="eyebrow" data-i18n="openEyebrow">BUILT IN THE OPEN</p><h2 data-i18n="openTitle">Good information gets better when we build it together.</h2><p data-i18n="openBody">Help verify a resource, improve a translation, report an outdated detail, or make the site more accessible.</p><a class="button dark" href="https://github.com/Garantikoficial/project-humanity/issues" data-i18n="help">Help improve the project ↗</a></div><span class="ornament" aria-hidden="true">✳</span></section>
   </main>
-  <footer><span>© <span id="year"></span> Project Humanity</span><span>Open source · Community maintained</span><a href="https://github.com/Garantikoficial/project-humanity">GitHub ↗</a></footer>
+  <footer><span>© <span id="year"></span> Project Humanity</span><span data-i18n="footerNote">Open source · Community maintained</span><a href="https://github.com/Garantikoficial/project-humanity">GitHub ↗</a></footer>
 </body>
 </html>
