@@ -5,18 +5,18 @@ document.querySelector("#year").textContent=new Date().getFullYear();
 function render(){
   const q=state.query.trim().toLowerCase(),loc=state.location.trim().toLowerCase();
   const matches=state.resources.filter(r=>{
-    const hay=[r.name,r.description,r.category,r.location].join(" ").toLowerCase();
+    const hay=[r.name,r.description,r.category,r.location,(r.languages||[]).join(" ")].join(" ").toLowerCase();
     return(!q||hay.includes(q))&&(state.category==="all"||r.category===state.category)&&(!loc||(r.location||"").toLowerCase().includes(loc));
   });
   count.textContent=`${matches.length} ${matches.length===1?"resource":"resources"}`;
   list.replaceChildren();
-  if(!matches.length){const p=document.createElement("p");p.className="empty";p.textContent=state.resources.length?"No matches. Try another search or clear a filter.":"The directory is being prepared. No resources have been published yet; listings will be added after verification.";list.append(p);return;}
+  if(!matches.length){const p=document.createElement("p");p.className="empty";p.textContent=state.resources.length?"No matches. Try another search or clear a filter.":"No resources are currently listed.";list.append(p);return;}
   for(const r of matches){
     const card=document.createElement("article");card.className="resource-card";
     const tag=document.createElement("span");tag.className="pill";tag.textContent=r.category;
     const title=document.createElement("h3");title.textContent=r.name;
     const desc=document.createElement("p");desc.textContent=r.description;
-    const meta=document.createElement("div");meta.className="meta";meta.textContent=[r.location,r.reviewed?`Checked: ${r.reviewed}`:"Review date not supplied"].filter(Boolean).join(" · ");
+    const meta=document.createElement("div");meta.className="meta";meta.textContent=[r.location,r.reviewed?`Checked: ${r.reviewed}`:"Review date not supplied",r.languages?.length?`Languages: ${r.languages.join(", ")}`:"",r.phone?`Phone: ${r.phone}`:""].filter(Boolean).join(" · ");
     card.append(tag,title,desc,meta);
     if(r.url){const a=document.createElement("a");a.href=r.url;a.target="_blank";a.rel="noopener noreferrer";a.textContent="Visit original source ↗";card.append(a);}
     list.append(card);
