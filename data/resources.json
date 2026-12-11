@@ -1,4 +1,54 @@
 {
   "schema_version": 1,
-  "resources": []
+  "resources": [
+    {
+      "name": "Kaunas City Social Services Centre",
+      "description": "Municipal social services, including assessment and coordination of social support. Contact the centre to ask which service fits your situation; eligibility and availability are assessed by the provider.",
+      "category": "Social support",
+      "location": "Kaunas, Lithuania",
+      "url": "https://www.kaunospc.lt/kontaktai/",
+      "reviewed": "2026-12-11",
+      "languages": [
+        "Lithuanian"
+      ],
+      "phone": "+370 37 322462"
+    },
+    {
+      "name": "Kaunas municipal social assistance services",
+      "description": "Official municipal service catalogue covering social assistance, temporary accommodation, free meals for eligible residents, support for people experiencing domestic violence, and other services. Check each service page for eligibility and application steps.",
+      "category": "Food and housing",
+      "location": "Kaunas, Lithuania",
+      "url": "https://epaslaugos.kaunas.lt/paslaugos/kategorijos/socialine-apsauga-ir-pagalba/",
+      "reviewed": "2026-12-11",
+      "languages": [
+        "Lithuanian"
+      ]
+    },
+    {
+      "name": "Emergency help — 112",
+      "description": "Call 112 for an immediate threat to life, health, safety, the environment, or property. The number is free and available 24/7 in Lithuania. Do not use it for routine information or non-emergency social support.",
+      "category": "Emergency",
+      "location": "Lithuania",
+      "url": "https://bpc.lrv.lt/lt/numeris-112/",
+      "reviewed": "2026-12-11",
+      "languages": [
+        "Lithuanian",
+        "English",
+        "Russian",
+        "Polish"
+      ],
+      "phone": "112"
+    },
+    {
+      "name": "Emotional support helplines in Lithuania",
+      "description": "UNHCR Lithuania lists emotional-support contacts including Jaunimo linija, Vilties linija, Vaikų linija, and Nelik vienas. Check the source for current hours, languages, and contact options before relying on a service.",
+      "category": "Emotional support",
+      "location": "Lithuania",
+      "url": "https://help.unhcr.org/lithuania/where-to-find-help-in-lithuania/helpline-services/",
+      "reviewed": "2026-12-11",
+      "languages": [
+        "Lithuanian"
+      ]
+    }
+  ]
 }
