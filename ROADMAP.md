@@ -1,31 +1,34 @@
 # Roadmap
 
-This roadmap describes intended work, not completed features or promised delivery dates.
+This roadmap distinguishes shipped work from plans. It is not a promise of delivery dates.
 
-## Milestone 1 — Trustworthy foundation
+## Shipped
 
-- [x] Publish project purpose and contribution guidance.
-- [x] Create a responsive static prototype.
-- [x] Add client-side search and filters.
-- [x] Start with an empty directory rather than fabricated listings.
-- [ ] Agree on initial categories and review criteria.
-- [ ] Add real listings only after source verification.
+- [x] Publish the project purpose, MIT license, contribution guide, code of conduct, and security notes.
+- [x] Build a responsive, dependency-free static directory.
+- [x] Add client-side text, category, and location filtering.
+- [x] Add English, Lithuanian, and Russian interface translations.
+- [x] Publish a small, source-linked starter set for Lithuania.
+- [x] Record review dates and validate directory data in CI.
 
-## Milestone 2 — Community maintenance
+## Next: trust and maintainability
 
-- [ ] Document a correction and review workflow.
-- [ ] Add automated checks for record structure and links.
-- [ ] Add translation guidance and another language.
-- [ ] Invite maintainers and community reviewers.
+- [ ] Add a documented periodic review process and stale-record reporting.
+- [ ] Add automated tests for filtering, language switching, and rendering.
+- [ ] Verify keyboard and screen-reader behavior with manual test notes.
+- [ ] Add a clear process for community corrections and translation review.
+- [ ] Expand coverage only when maintainers can verify and keep entries current.
 
-## Milestone 3 — Responsible growth
+## Later: community-led growth
 
-- [ ] Test accessibility with keyboard and assistive technologies.
-- [ ] Improve mobile and low-bandwidth experience.
-- [ ] Evaluate whether localized directories can be maintained reliably.
+- [ ] Invite local organizations and community reviewers to contribute.
+- [ ] Evaluate whether a location map adds value without collecting visitor location.
+- [ ] Consider additional languages based on actual community contributions.
+- [ ] Publish transparent project activity and maintenance metrics.
 
-## Out of scope for the first prototype
+## Out of scope
 
 - Collecting personal cases or sensitive user data.
 - Promising direct aid, eligibility, or service availability.
 - Publishing unverified directories or scraped contact data.
+- Tracking visitors or collecting precise location by default.
