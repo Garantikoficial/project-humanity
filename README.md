@@ -2,12 +2,12 @@
 
 An open-source, community-maintained directory intended to help people discover practical support and trustworthy resources.
 
-**Status: early prototype.** The directory is deliberately empty until real listings can be verified. This project does not itself provide aid or guarantee that any service is available.
+**Status: early prototype.** The site currently includes a small starter set of public Lithuania resources, including Kaunas municipal services and national emergency/support information. Listings are not endorsements and do not guarantee eligibility, availability, or outcomes.
 
 ## Goals
 
 - Make public support information easier to discover.
-- Show the source and date checked for each listing.
+- Show a public source and the date each listing was checked.
 - Support accessible, multilingual information.
 - Keep the site simple and privacy-conscious.
 
@@ -21,9 +21,19 @@ python -m http.server 8000
 
 Open http://localhost:8000.
 
+## Directory data
+
+Listings are stored in `data/resources.json`. Every record must include a factual description, location, HTTPS source URL, and review date. Optional language and phone fields are displayed when provided. Check the original provider source before relying on details; information can change.
+
+Run the validation script with Node.js:
+
+```bash
+node scripts/validate.mjs
+```
+
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) before adding listings or code. Never invent services, eligibility rules, contact details, or availability. Every published resource needs a reliable public source and a review date.
+See [CONTRIBUTING.md](CONTRIBUTING.md). Never invent services, eligibility rules, contact details, or availability. Add only information supported by a reliable public source and record when it was checked.
 
 ## Project documents
 
