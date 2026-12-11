@@ -9,7 +9,6 @@ if (data.schema_version !== 1 || !Array.isArray(data.resources)) {
 }
 const required = ["name", "description", "category", "location", "url", "reviewed"];
 const seen = new Set();
-const allowedLanguages = new Set(["Lithuanian", "English", "Russian", "Polish", "Ukrainian", "Other"]);
 for (const [index, item] of data.resources.entries()) {
   const label = `Resource ${index + 1}`;
   if (!item || typeof item !== "object" || Array.isArray(item)) throw new Error(`${label}: expected an object`);
